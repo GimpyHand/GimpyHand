@@ -87,9 +87,4 @@ Comfortable across **Rails / JS / Python** when the job calls for it — primary
 
 [Start a project →](https://bralyx.ca) · open an issue on any public repo · or reach out via [bralyx.ca](https://bralyx.ca)
 
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=GimpyHand&show_icons=true&theme=transparent&hide_border=true&title_color=3d5a40&icon_color=3d5a40&text_color=8b8b8b&bg_color=00000000" alt="GitHub stats" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GimpyHand&layout=compact&theme=transparent&hide_border=true&title_color=3d5a40&text_color=8b8b8b&bg_color=00000000" alt="Top languages" height="150" />
-
 </div>
