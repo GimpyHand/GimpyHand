@@ -34,7 +34,7 @@ Day-to-day that means full-stack TypeScript/JS, Salesforce & ERP tooling, Hostin
 
 Custom websites, web applications, automation, and data integrations for small and mid-size businesses. Recent work includes the company marketing site and a live Winnipeg events catalog on SvelteKit + Hostinger Node.
 
-**Client work** lives under the [Bralyx-Digital](https://github.com/Bralyx-Digital) org (e.g. [Don Pedro's Guitars](https://github.com/Bralyx-Digital/Don-Pedros-Guitars) — Clerk + SvelteKit storefront).
+**Client work** lives under the [Bralyx-Digital](https://github.com/Bralyx-Digital) org (private repos) — e.g. [Don Pedro's Guitars](https://donpedroguitars.com) (Clerk + SvelteKit storefront).
 
 ---
 
