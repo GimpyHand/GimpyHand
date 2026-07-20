@@ -46,8 +46,6 @@ Custom websites, web applications, automation, and data integrations for small a
 | [simple-totp](https://github.com/GimpyHand/simple-totp) | Portable offline USB TOTP authenticator (Rust) |
 | [Dynamics-GP-AR-AP-Exporter-Parser](https://github.com/GimpyHand/Dynamics-GP-AR-AP-Exporter-Parser) | Parse Dynamics GP AP/AR PDF exports |
 | [Windows-Scrap-Logbook](https://github.com/GimpyHand/Windows-Scrap-Logbook) | Desktop scrap / waste tracker |
-| [UI-Component-Library](https://github.com/GimpyHand/UI-Component-Library) | shadcn-style component distribution experiments |
-| [os-taxonomy](https://github.com/GimpyHand/os-taxonomy) | Personal OS / learning taxonomy |
 
 Private work spans **ERP rewrites**, **Salesforce MCP tooling**, **Freshdesk ↔ Fizzy sync**, and mobile experiments like GotchaCam — ask if you want details on stack or approach.
 
