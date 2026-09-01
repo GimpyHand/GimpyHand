@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220" role="img" aria-label="Alex Jessup">
+  <defs>
+    <linearGradient id="title" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#82eeff"/>
+      <stop offset="45%" stop-color="#6a85ff"/>
+      <stop offset="100%" stop-color="#b388eb"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4ecdc4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4ecdc4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#4ecdc4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="220" rx="16" fill="#181c22"/>
+  <rect x="1" y="1" width="718" height="218" rx="15" fill="none" stroke="#3d4455" stroke-width="1"/>
+  <rect x="48" y="168" width="624" height="2" fill="url(#glow)"/>
+  <text x="360" y="92" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="42" font-weight="700" letter-spacing="6" fill="url(#title)">ALEX JESSUP</text>
+  <text x="360" y="128" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="3" fill="#787c99">CONTRACT FULL-STACK · TOOLS · AUTOMATION · INTEGRATIONS</text>
+  <text x="360" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2" fill="#4ecdc4">TYPESCRIPT · SVELTEKIT · BUN · OMARCHY · ERP · SALESFORCE</text>
+</svg>

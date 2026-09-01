@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="148" viewBox="0 0 680 148" role="img" aria-label="Open source">
+  <rect width="680" height="148" rx="14" fill="#181c22"/>
+  <rect x="1" y="1" width="678" height="146" rx="13" fill="none" stroke="#3d4455" stroke-width="1"/>
+  <text x="24" y="32" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#4ecdc4">OPEN SOURCE</text>
+  <text x="24" y="68" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#82eeff">simple-totp</text>
+  <text x="200" y="68" font-family="ui-monospace, monospace" font-size="12" fill="#787c99">offline usb totp · rust</text>
+  <text x="24" y="104" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#82eeff">port-killer</text>
+  <text x="200" y="104" font-family="ui-monospace, monospace" font-size="12" fill="#787c99">kill dev servers · omarchy bar · rust</text>
+  <text x="24" y="132" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#82eeff">dynamics-gp parser</text>
+  <text x="200" y="132" font-family="ui-monospace, monospace" font-size="12" fill="#787c99">ap/ar pdf exports · python</text>
+</svg>
