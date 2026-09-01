@@ -15,6 +15,6 @@
   <rect x="1" y="1" width="718" height="218" rx="15" fill="none" stroke="#3d4455" stroke-width="1"/>
   <rect x="48" y="168" width="624" height="2" fill="url(#glow)"/>
   <text x="360" y="92" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="42" font-weight="700" letter-spacing="6" fill="url(#title)">ALEX JESSUP</text>
-  <text x="360" y="128" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="3" fill="#787c99">CONTRACT FULL-STACK · TOOLS · AUTOMATION · INTEGRATIONS</text>
-  <text x="360" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2" fill="#4ecdc4">TYPESCRIPT · SVELTEKIT · BUN · OMARCHY · ERP · SALESFORCE</text>
+  <text x="360" y="128" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="3" fill="#d1d7e0">CONTRACT FULL-STACK Â· INTERNAL TOOLS Â· AUTOMATION Â· INTEGRATIONS</text>
+  <text x="360" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2" fill="#4ecdc4">TYPESCRIPT Â· SVELTEKIT Â· BUN Â· OMARCHY PLUGINS Â· ERP Â· SALESFORCE</text>
 </svg>
