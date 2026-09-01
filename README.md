@@ -4,6 +4,8 @@
 
 **Contract full-stack developer** · internal tools, automation & integrations
 
+TypeScript · SvelteKit · Bun · Omarchy plugins · ERP & Salesforce
+
 [Bralyx Digital](https://bralyx.ca) · [GitHub](https://github.com/GimpyHand) · [Bralyx-Digital org](https://github.com/Bralyx-Digital)
 
 </div>
