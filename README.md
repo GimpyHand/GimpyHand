@@ -22,7 +22,7 @@ Day-to-day that means **TypeScript + SvelteKit + Bun**, Salesforce & ERP tooling
 |---|---|
 | **Studio** | [Bralyx Digital](https://bralyx.ca) — family-owned; websites, apps, automation, ongoing support |
 | **Orgs** | [Bralyx-Digital](https://github.com/Bralyx-Digital) · [Cadorath](https://github.com/Cadorath) |
-| **Focus** | Internal tools · integrations · ops dashboards · client sites · Linux desktop UX |
+| **Focus** | Client storefronts · internal tools · integrations · ops dashboards |
 
 ---
 
@@ -34,23 +34,33 @@ Day-to-day that means **TypeScript + SvelteKit + Bun**, Salesforce & ERP tooling
   <a href="https://github.com/Bralyx-Digital"><img src="https://img.shields.io/badge/GitHub-Bralyx--Digital-24292e?style=for-the-badge&logo=github&logoColor=white" alt="Bralyx-Digital" /></a>
 </p>
 
-Custom websites, web applications, automation, and data integrations for small and mid-size businesses. Recent work includes the company marketing site, a live Winnipeg events catalog (SvelteKit + Hostinger Node), and client apps from storefronts to mobile.
-
-**Client work** lives under the [Bralyx-Digital](https://github.com/Bralyx-Digital) org (mostly private) — e.g. [Don Pedro's Guitars](https://donpedroguitars.com) (Clerk + SvelteKit storefront), Nostalgia Radio (OTR streaming across web & mobile), and LookSpeak (on-device Flutter vision for accessibility).
+Custom websites, web applications, automation, and data integrations for small and mid-size businesses — shipped on Hostinger Node, Square, Clerk, and Salesforce where the job calls for it.
 
 ---
 
-## Featured public projects
+## Featured client work
 
-| Project | What it is |
+Shipped sites under the [Bralyx-Digital](https://github.com/Bralyx-Digital) org (mostly private repos).
+
+| Site | What |
+|------|------|
+| [**Jessup's Jerky**](https://jessupsjerky.ca) | Live storefront — TanStack Start + Square checkout + [UCP](https://ucp.dev) agent shopping (MCP catalog & checkout) |
+| [**Don Pedro's Guitars**](https://donpedroguitars.com) | Custom guitar listings — SvelteKit + Clerk + SQLite on Hostinger |
+| [**bralyx.ca**](https://bralyx.ca) | Studio marketing site + live [Winnipeg events catalog](https://bralyx.ca/events/) (SvelteKit + Hostinger Node) |
+
+---
+
+## Featured open source
+
+Polished public tools — not client repos, not works in progress.
+
+| Project | What |
 |---------|------------|
-| [omarchy-t3code](https://github.com/GimpyHand/omarchy-t3code) | **T3 Command Center** — native Omarchy bar client for [T3 Code](https://t3.gg/) Inbox & threads over Relay |
-| [bralyx-reminders](https://github.com/GimpyHand/bralyx-reminders) | Reminders panel for the Omarchy Quattro shell (QML) |
-| [port-killer](https://github.com/GimpyHand/port-killer) | Kill stuck dev TCP servers from the Omarchy bar (Rust) |
 | [simple-totp](https://github.com/GimpyHand/simple-totp) | Portable offline USB TOTP authenticator (Rust) |
+| [port-killer](https://github.com/GimpyHand/port-killer) | Kill stuck dev TCP servers from the Omarchy bar (Rust) |
 | [Dynamics-GP-AR-AP-Exporter-Parser](https://github.com/GimpyHand/Dynamics-GP-AR-AP-Exporter-Parser) | Parse Dynamics GP AP/AR PDF exports |
 
-Private work spans a **unified ERP rewrite**, **aerospace MRO scrap logging**, **Salesforce MCP tooling**, **Freshdesk ↔ Fizzy sync**, booking & family PWAs, and mobile experiments like GotchaCam — ask if you want stack or approach details.
+Private work also includes a **unified ERP rewrite**, **aerospace MRO scrap logging**, and **Salesforce / support automation** — ask if you want stack or approach details.
 
 ---
 
@@ -64,7 +74,7 @@ Private work spans a **unified ERP rewrite**, **aerospace MRO scrap logging**, *
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Square-006AFF?style=flat-square&logo=square&logoColor=white" alt="Square" />
   <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
@@ -73,15 +83,15 @@ Private work spans a **unified ERP rewrite**, **aerospace MRO scrap logging**, *
   <img src="https://img.shields.io/badge/Hostinger-6747ED?style=flat-square&logoColor=white" alt="Hostinger" />
 </p>
 
-Comfortable across **Rails / JS / Python** when the job calls for it — primary shipping stack is **TypeScript + SvelteKit + Bun**, with Rust for small CLI tools and QML for Omarchy shell plugins.
+Comfortable across **Rails / JS / Python** when the job calls for it — primary shipping stack is **TypeScript + SvelteKit + Bun**, with Rust for small CLI tools.
 
 ---
 
 ## Currently building
 
-- **Omarchy native plugins** — T3 Command Center, reminders, port killer, Teams chat
-- **Business systems & client sites** through Bralyx Digital
+- **Omarchy native plugins** — [T3 Command Center](https://github.com/GimpyHand/omarchy-t3code), reminders, Teams chat
 - **ERP rewrite**, aerospace ops tooling, and Salesforce / support automation
+- New client sites through **Bralyx Digital**
 
 ---
 
